@@ -982,12 +982,13 @@
                   <node concept="37vLTw" id="7OJcYq__o_V" role="2XxRq1">
                     <ref role="3cqZAo" node="7OJcYq__o_N" resolve="roots" />
                   </node>
-                  <node concept="2YIFZM" id="7OJcYq__o_W" role="2XxRq1">
-                    <ref role="1Pybhc" to="7que:~MetaPointer" resolve="MetaPointer" />
-                    <ref role="37wK5l" to="7que:~MetaPointer.from(io.lionweb.language.LanguageEntity)" resolve="from" />
-                    <node concept="2YIFZM" id="7OJcYq__o_X" role="37wK5m">
+                  <node concept="2OqwBi" id="7OJcYq__o_W" role="2XxRq1">
+                    <node concept="2YIFZM" id="7OJcYq__o_X" role="2Oq$k0">
                       <ref role="1Pybhc" to="pxq1:~LionCore" resolve="LionCore" />
                       <ref role="37wK5l" to="pxq1:~LionCore.getProperty()" resolve="getProperty" />
+                    </node>
+                    <node concept="liA8E" id="LWt774518591" role="2OqNvi">
+                      <ref role="37wK5l" to="2qhi:~LanguageEntity.toMetaPointer()" resolve="toMetaPointer" />
                     </node>
                   </node>
                   <node concept="Xl_RD" id="7OJcYq__o_Y" role="2XxRq1">
@@ -1118,12 +1119,13 @@
                   <node concept="37vLTw" id="7OJcYq__qEN" role="2XxRq1">
                     <ref role="3cqZAo" node="7OJcYq__qEF" resolve="roots" />
                   </node>
-                  <node concept="2YIFZM" id="7OJcYq__qEO" role="2XxRq1">
-                    <ref role="1Pybhc" to="7que:~MetaPointer" resolve="MetaPointer" />
-                    <ref role="37wK5l" to="7que:~MetaPointer.from(io.lionweb.language.LanguageEntity)" resolve="from" />
-                    <node concept="2YIFZM" id="7OJcYq__qEP" role="37wK5m">
+                  <node concept="2OqwBi" id="7OJcYq__qEO" role="2XxRq1">
+                    <node concept="2YIFZM" id="7OJcYq__qEP" role="2Oq$k0">
                       <ref role="37wK5l" to="pxq1:~LionCore.getContainment()" resolve="getContainment" />
                       <ref role="1Pybhc" to="pxq1:~LionCore" resolve="LionCore" />
+                    </node>
+                    <node concept="liA8E" id="LWt24451149" role="2OqNvi">
+                      <ref role="37wK5l" to="2qhi:~LanguageEntity.toMetaPointer()" resolve="toMetaPointer" />
                     </node>
                   </node>
                   <node concept="Xl_RD" id="7OJcYq__qEQ" role="2XxRq1">
@@ -1254,12 +1256,13 @@
                   <node concept="37vLTw" id="7OJcYq__taN" role="2XxRq1">
                     <ref role="3cqZAo" node="7OJcYq__taF" resolve="roots" />
                   </node>
-                  <node concept="2YIFZM" id="7OJcYq__taO" role="2XxRq1">
-                    <ref role="1Pybhc" to="7que:~MetaPointer" resolve="MetaPointer" />
-                    <ref role="37wK5l" to="7que:~MetaPointer.from(io.lionweb.language.LanguageEntity)" resolve="from" />
-                    <node concept="2YIFZM" id="7OJcYq__taP" role="37wK5m">
+                  <node concept="2OqwBi" id="7OJcYq__taO" role="2XxRq1">
+                    <node concept="2YIFZM" id="7OJcYq__taP" role="2Oq$k0">
                       <ref role="1Pybhc" to="pxq1:~LionCore" resolve="LionCore" />
                       <ref role="37wK5l" to="pxq1:~LionCore.getInterface()" resolve="getInterface" />
+                    </node>
+                    <node concept="liA8E" id="LWt630667498" role="2OqNvi">
+                      <ref role="37wK5l" to="2qhi:~LanguageEntity.toMetaPointer()" resolve="toMetaPointer" />
                     </node>
                   </node>
                   <node concept="Xl_RD" id="7OJcYq__taQ" role="2XxRq1">
@@ -1396,10 +1399,8 @@
           </node>
         </node>
         <node concept="3cpWs6" id="7OJcYq__j1F" role="3cqZAp">
-          <node concept="2YIFZM" id="7OJcYq__j1G" role="3cqZAk">
-            <ref role="37wK5l" to="7que:~MetaPointer.from(io.lionweb.language.Feature)" resolve="from" />
-            <ref role="1Pybhc" to="7que:~MetaPointer" resolve="MetaPointer" />
-            <node concept="2OqwBi" id="7OJcYq__j1H" role="37wK5m">
+          <node concept="2OqwBi" id="7OJcYq__j1G" role="3cqZAk">
+            <node concept="2OqwBi" id="7OJcYq__j1H" role="2Oq$k0">
               <node concept="2OqwBi" id="7OJcYq__j1I" role="2Oq$k0">
                 <node concept="2OqwBi" id="7OJcYq__j1J" role="2Oq$k0">
                   <node concept="liA8E" id="7OJcYq__j1K" role="2OqNvi">
@@ -1452,6 +1453,9 @@
               <node concept="liA8E" id="7OJcYq__j1U" role="2OqNvi">
                 <ref role="37wK5l" to="33ny:~Iterator.next()" resolve="next" />
               </node>
+            </node>
+            <node concept="liA8E" id="LWt259862736" role="2OqNvi">
+              <ref role="37wK5l" to="2qhi:~Feature.toMetaPointer()" resolve="toMetaPointer" />
             </node>
           </node>
         </node>

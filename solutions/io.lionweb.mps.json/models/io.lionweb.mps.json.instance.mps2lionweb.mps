@@ -1513,11 +1513,12 @@
             <node concept="3uibUv" id="5JNiskjwDHx" role="1tU5fm">
               <ref role="3uigEE" to="7que:~MetaPointer" resolve="MetaPointer" />
             </node>
-            <node concept="2YIFZM" id="5JNiskjwQOz" role="33vP2m">
-              <ref role="1Pybhc" to="7que:~MetaPointer" resolve="MetaPointer" />
-              <ref role="37wK5l" to="7que:~MetaPointer.from(io.lionweb.language.LanguageEntity)" resolve="from" />
-              <node concept="37vLTw" id="5JNiskjwVbM" role="37wK5m">
+            <node concept="2OqwBi" id="5JNiskjwQOz" role="33vP2m">
+              <node concept="37vLTw" id="5JNiskjwVbM" role="2Oq$k0">
                 <ref role="3cqZAo" node="5JNiskjvTXg" resolve="ann" />
+              </node>
+              <node concept="liA8E" id="LWt954869308" role="2OqNvi">
+                <ref role="37wK5l" to="2qhi:~LanguageEntity.toMetaPointer()" resolve="toMetaPointer" />
               </node>
             </node>
           </node>
@@ -1528,16 +1529,17 @@
             <node concept="3uibUv" id="5JNiskjwt_7" role="1tU5fm">
               <ref role="3uigEE" to="7que:~MetaPointer" resolve="MetaPointer" />
             </node>
-            <node concept="2YIFZM" id="7OJcYq_6UdX" role="33vP2m">
-              <ref role="37wK5l" to="7que:~MetaPointer.from(io.lionweb.language.Feature)" resolve="from" />
-              <ref role="1Pybhc" to="7que:~MetaPointer" resolve="MetaPointer" />
-              <node concept="2OqwBi" id="7OJcYq_73n3" role="37wK5m">
+            <node concept="2OqwBi" id="7OJcYq_6UdX" role="33vP2m">
+              <node concept="2OqwBi" id="7OJcYq_73n3" role="2Oq$k0">
                 <node concept="37vLTw" id="7OJcYq_6YSC" role="2Oq$k0">
                   <ref role="3cqZAo" node="7OJcYq_6i0q" resolve="staple" />
                 </node>
                 <node concept="liA8E" id="7OJcYq_78bw" role="2OqNvi">
                   <ref role="37wK5l" to="6peh:7OJcYqxTQ2j" resolve="getJson" />
                 </node>
+              </node>
+              <node concept="liA8E" id="LWt61946352" role="2OqNvi">
+                <ref role="37wK5l" to="2qhi:~Feature.toMetaPointer()" resolve="toMetaPointer" />
               </node>
             </node>
           </node>

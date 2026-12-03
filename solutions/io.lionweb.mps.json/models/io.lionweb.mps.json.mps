@@ -9926,16 +9926,17 @@
                 <node concept="1bVj0M" id="5JNiskj_14Q" role="23t8la">
                   <node concept="3clFbS" id="5JNiskj_14R" role="1bW5cS">
                     <node concept="3clFbF" id="5JNiskj_2EK" role="3cqZAp">
-                      <node concept="2YIFZM" id="5JNiskj_3ZK" role="3clFbG">
-                        <ref role="1Pybhc" to="7que:~MetaPointer" resolve="MetaPointer" />
-                        <ref role="37wK5l" to="7que:~MetaPointer.from(io.lionweb.language.LanguageEntity)" resolve="from" />
-                        <node concept="2OqwBi" id="7OJcYqzMGWa" role="37wK5m">
+                      <node concept="2OqwBi" id="5JNiskj_3ZK" role="3clFbG">
+                        <node concept="2OqwBi" id="7OJcYqzMGWa" role="2Oq$k0">
                           <node concept="37vLTw" id="5JNiskj_5_R" role="2Oq$k0">
                             <ref role="3cqZAo" node="6r4IH3RnmiM" resolve="it" />
                           </node>
                           <node concept="liA8E" id="7OJcYqzMKKi" role="2OqNvi">
                             <ref role="37wK5l" node="7OJcYq_2Qii" resolve="getJsonAnnotation" />
                           </node>
+                        </node>
+                        <node concept="liA8E" id="LWt45216425" role="2OqNvi">
+                          <ref role="37wK5l" to="2qhi:~LanguageEntity.toMetaPointer()" resolve="toMetaPointer" />
                         </node>
                       </node>
                     </node>
@@ -9984,16 +9985,17 @@
                 <node concept="1bVj0M" id="5JNiskj_bOD" role="23t8la">
                   <node concept="3clFbS" id="5JNiskj_bOE" role="1bW5cS">
                     <node concept="3clFbF" id="5JNiskj_dpt" role="3cqZAp">
-                      <node concept="2YIFZM" id="5JNiskj_f6E" role="3clFbG">
-                        <ref role="37wK5l" to="7que:~MetaPointer.from(io.lionweb.language.Feature)" resolve="from" />
-                        <ref role="1Pybhc" to="7que:~MetaPointer" resolve="MetaPointer" />
-                        <node concept="2OqwBi" id="7OJcYqzMP4T" role="37wK5m">
+                      <node concept="2OqwBi" id="5JNiskj_f6E" role="3clFbG">
+                        <node concept="2OqwBi" id="7OJcYqzMP4T" role="2Oq$k0">
                           <node concept="37vLTw" id="5JNiskj_gAy" role="2Oq$k0">
                             <ref role="3cqZAo" node="6r4IH3RnmiO" resolve="it" />
                           </node>
                           <node concept="liA8E" id="7OJcYqzMT2L" role="2OqNvi">
                             <ref role="37wK5l" node="7OJcYqxTQ2j" resolve="getJson" />
                           </node>
+                        </node>
+                        <node concept="liA8E" id="LWt569656660" role="2OqNvi">
+                          <ref role="37wK5l" to="2qhi:~Feature.toMetaPointer()" resolve="toMetaPointer" />
                         </node>
                       </node>
                     </node>

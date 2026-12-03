@@ -5,7 +5,7 @@
 * Supports _structured data types_.
 * Added warning when using specialized links in LionWeb-aware languages.
 * Added intentions on `LionWebLanguage` to synchronize rootable / partition flag.
-* Bump lionweb-java dependency to v1.4.5.
+* Bump lionweb-java dependency to v1.6.1.
 * Bump apache-cli dependency to 1.11.0.
 
 ## 0.3.0
