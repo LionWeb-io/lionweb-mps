@@ -3409,11 +3409,12 @@
                   </node>
                   <node concept="liA8E" id="4R9posqs$dy" role="2OqNvi">
                     <ref role="37wK5l" to="pe0e:4R9posqrkh9" resolve="lookupLanguage" />
-                    <node concept="2YIFZM" id="RuBGkv9tR9" role="37wK5m">
-                      <ref role="37wK5l" to="7que:~LanguageVersion.fromLanguage(io.lionweb.language.Language)" resolve="fromLanguage" />
-                      <ref role="1Pybhc" to="7que:~LanguageVersion" resolve="LanguageVersion" />
-                      <node concept="37vLTw" id="RuBGkv9tRa" role="37wK5m">
+                    <node concept="2OqwBi" id="RuBGkv9tR9" role="37wK5m">
+                      <node concept="37vLTw" id="RuBGkv9tRa" role="2Oq$k0">
                         <ref role="3cqZAo" node="4R9posqqswo" resolve="json" />
+                      </node>
+                      <node concept="liA8E" id="LWt581204732" role="2OqNvi">
+                        <ref role="37wK5l" to="2qhi:~Language.toLanguageVersion()" resolve="toLanguageVersion" />
                       </node>
                     </node>
                   </node>
@@ -3978,11 +3979,12 @@
                   </node>
                   <node concept="liA8E" id="4R9posqtRfi" role="2OqNvi">
                     <ref role="37wK5l" to="pe0e:A9P4gGMVzW" resolve="lookupConcept" />
-                    <node concept="2YIFZM" id="4R9posr6FkK" role="37wK5m">
-                      <ref role="1Pybhc" to="7que:~MetaPointer" resolve="MetaPointer" />
-                      <ref role="37wK5l" to="7que:~MetaPointer.from(io.lionweb.language.LanguageEntity)" resolve="from" />
-                      <node concept="37vLTw" id="4R9posr6FkL" role="37wK5m">
+                    <node concept="2OqwBi" id="4R9posr6FkK" role="37wK5m">
+                      <node concept="37vLTw" id="4R9posr6FkL" role="2Oq$k0">
                         <ref role="3cqZAo" node="4R9posqqs$9" resolve="json" />
+                      </node>
+                      <node concept="liA8E" id="LWt884712165" role="2OqNvi">
+                        <ref role="37wK5l" to="2qhi:~LanguageEntity.toMetaPointer()" resolve="toMetaPointer" />
                       </node>
                     </node>
                     <node concept="37vLTw" id="3M8YG$eghkg" role="37wK5m">
@@ -4088,11 +4090,12 @@
                   </node>
                   <node concept="liA8E" id="4R9posqBGWA" role="2OqNvi">
                     <ref role="37wK5l" to="pe0e:4R9posqu9Pb" resolve="lookupIface" />
-                    <node concept="2YIFZM" id="3M8YG$egE6a" role="37wK5m">
-                      <ref role="1Pybhc" to="7que:~MetaPointer" resolve="MetaPointer" />
-                      <ref role="37wK5l" to="7que:~MetaPointer.from(io.lionweb.language.LanguageEntity)" resolve="from" />
-                      <node concept="37vLTw" id="3M8YG$egE6b" role="37wK5m">
+                    <node concept="2OqwBi" id="3M8YG$egE6a" role="37wK5m">
+                      <node concept="37vLTw" id="3M8YG$egE6b" role="2Oq$k0">
                         <ref role="3cqZAo" node="4R9posqqs_4" resolve="json" />
+                      </node>
+                      <node concept="liA8E" id="LWt917955171" role="2OqNvi">
+                        <ref role="37wK5l" to="2qhi:~LanguageEntity.toMetaPointer()" resolve="toMetaPointer" />
                       </node>
                     </node>
                     <node concept="37vLTw" id="3M8YG$egJjZ" role="37wK5m">
@@ -4197,11 +4200,12 @@
                   </node>
                   <node concept="liA8E" id="1xqd6psYInG" role="2OqNvi">
                     <ref role="37wK5l" to="pe0e:A9P4gGMVzW" resolve="lookupConcept" />
-                    <node concept="2YIFZM" id="3M8YG$egQOB" role="37wK5m">
-                      <ref role="1Pybhc" to="7que:~MetaPointer" resolve="MetaPointer" />
-                      <ref role="37wK5l" to="7que:~MetaPointer.from(io.lionweb.language.LanguageEntity)" resolve="from" />
-                      <node concept="37vLTw" id="3M8YG$egQOC" role="37wK5m">
+                    <node concept="2OqwBi" id="3M8YG$egQOB" role="37wK5m">
+                      <node concept="37vLTw" id="3M8YG$egQOC" role="2Oq$k0">
                         <ref role="3cqZAo" node="1xqd6psYInW" resolve="json" />
+                      </node>
+                      <node concept="liA8E" id="LWt259263494" role="2OqNvi">
+                        <ref role="37wK5l" to="2qhi:~LanguageEntity.toMetaPointer()" resolve="toMetaPointer" />
                       </node>
                     </node>
                     <node concept="37vLTw" id="3M8YG$egW9_" role="37wK5m">
@@ -4941,11 +4945,12 @@
                   </node>
                   <node concept="liA8E" id="4R9posqSsEI" role="2OqNvi">
                     <ref role="37wK5l" to="pe0e:4R9posqHJpl" resolve="lookupEnum" />
-                    <node concept="2YIFZM" id="3M8YG$eh3Lf" role="37wK5m">
-                      <ref role="1Pybhc" to="7que:~MetaPointer" resolve="MetaPointer" />
-                      <ref role="37wK5l" to="7que:~MetaPointer.from(io.lionweb.language.LanguageEntity)" resolve="from" />
-                      <node concept="37vLTw" id="3M8YG$eh3Lg" role="37wK5m">
+                    <node concept="2OqwBi" id="3M8YG$eh3Lf" role="37wK5m">
+                      <node concept="37vLTw" id="3M8YG$eh3Lg" role="2Oq$k0">
                         <ref role="3cqZAo" node="4R9posqqsD9" resolve="json" />
+                      </node>
+                      <node concept="liA8E" id="LWt434781292" role="2OqNvi">
+                        <ref role="37wK5l" to="2qhi:~LanguageEntity.toMetaPointer()" resolve="toMetaPointer" />
                       </node>
                     </node>
                     <node concept="37vLTw" id="3M8YG$eh99t" role="37wK5m">
@@ -5187,11 +5192,12 @@
                   </node>
                   <node concept="liA8E" id="4R9posqVY_b" role="2OqNvi">
                     <ref role="37wK5l" to="pe0e:4R9posqHKbN" resolve="lookupDataType" />
-                    <node concept="2YIFZM" id="3M8YG$ehgsm" role="37wK5m">
-                      <ref role="1Pybhc" to="7que:~MetaPointer" resolve="MetaPointer" />
-                      <ref role="37wK5l" to="7que:~MetaPointer.from(io.lionweb.language.LanguageEntity)" resolve="from" />
-                      <node concept="37vLTw" id="3M8YG$ehgsn" role="37wK5m">
+                    <node concept="2OqwBi" id="3M8YG$ehgsm" role="37wK5m">
+                      <node concept="37vLTw" id="3M8YG$ehgsn" role="2Oq$k0">
                         <ref role="3cqZAo" node="4R9posqqsFS" resolve="json" />
+                      </node>
+                      <node concept="liA8E" id="LWt466357255" role="2OqNvi">
+                        <ref role="37wK5l" to="2qhi:~LanguageEntity.toMetaPointer()" resolve="toMetaPointer" />
                       </node>
                     </node>
                     <node concept="37vLTw" id="3M8YG$ehlQX" role="37wK5m">
@@ -5300,11 +5306,12 @@
                   </node>
                   <node concept="liA8E" id="3XWyWzFEj8s" role="2OqNvi">
                     <ref role="37wK5l" to="pe0e:A9P4gGMVzW" resolve="lookupConcept" />
-                    <node concept="2YIFZM" id="3XWyWzFEj8t" role="37wK5m">
-                      <ref role="1Pybhc" to="7que:~MetaPointer" resolve="MetaPointer" />
-                      <ref role="37wK5l" to="7que:~MetaPointer.from(io.lionweb.language.LanguageEntity)" resolve="from" />
-                      <node concept="37vLTw" id="3XWyWzFEj8u" role="37wK5m">
+                    <node concept="2OqwBi" id="3XWyWzFEj8t" role="37wK5m">
+                      <node concept="37vLTw" id="3XWyWzFEj8u" role="2Oq$k0">
                         <ref role="3cqZAo" node="3XWyWzFDL33" resolve="json" />
+                      </node>
+                      <node concept="liA8E" id="LWt729043102" role="2OqNvi">
+                        <ref role="37wK5l" to="2qhi:~LanguageEntity.toMetaPointer()" resolve="toMetaPointer" />
                       </node>
                     </node>
                     <node concept="37vLTw" id="3XWyWzFEj8v" role="37wK5m">

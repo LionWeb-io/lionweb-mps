@@ -4042,10 +4042,8 @@
       <property role="TrG5h" value="builtins" />
       <node concept="3clFbS" id="3FWZcLVUMkn" role="3clF47">
         <node concept="3clFbF" id="3FWZcLVUMmX" role="3cqZAp">
-          <node concept="2YIFZM" id="3FWZcLVUNJI" role="3clFbG">
-            <ref role="37wK5l" to="7que:~LanguageVersion.fromLanguage(io.lionweb.language.Language)" resolve="fromLanguage" />
-            <ref role="1Pybhc" to="7que:~LanguageVersion" resolve="LanguageVersion" />
-            <node concept="2YIFZM" id="3FWZcLVUO03" role="37wK5m">
+          <node concept="2OqwBi" id="3FWZcLVUNJI" role="3clFbG">
+            <node concept="2YIFZM" id="3FWZcLVUO03" role="2Oq$k0">
               <ref role="1Pybhc" to="2qhi:~LionCoreBuiltins" resolve="LionCoreBuiltins" />
               <ref role="37wK5l" to="2qhi:~LionCoreBuiltins.getInstance(io.lionweb.LionWebVersion)" resolve="getInstance" />
               <node concept="2OqwBi" id="pwT61fr20N" role="37wK5m">
@@ -4056,6 +4054,9 @@
                   <ref role="37wK5l" to="6peh:1KsTggJdRV8" resolve="getVersion" />
                 </node>
               </node>
+            </node>
+            <node concept="liA8E" id="LWt716533722" role="2OqNvi">
+              <ref role="37wK5l" to="2qhi:~Language.toLanguageVersion()" resolve="toLanguageVersion" />
             </node>
           </node>
         </node>

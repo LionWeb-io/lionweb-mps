@@ -775,16 +775,17 @@
                             <node concept="37vLTw" id="7OJcYq_5AkX" role="3uHU7w">
                               <ref role="3cqZAo" node="5JNiskjdXox" resolve="classifier" />
                             </node>
-                            <node concept="2YIFZM" id="7OJcYq_5AkY" role="3uHU7B">
-                              <ref role="1Pybhc" to="7que:~MetaPointer" resolve="MetaPointer" />
-                              <ref role="37wK5l" to="7que:~MetaPointer.from(io.lionweb.language.LanguageEntity)" resolve="from" />
-                              <node concept="2OqwBi" id="7OJcYq_5AkZ" role="37wK5m">
+                            <node concept="2OqwBi" id="7OJcYq_5AkY" role="3uHU7B">
+                              <node concept="2OqwBi" id="7OJcYq_5AkZ" role="2Oq$k0">
                                 <node concept="37vLTw" id="7OJcYq_5Al0" role="2Oq$k0">
                                   <ref role="3cqZAo" node="6r4IH3RnmiQ" resolve="it" />
                                 </node>
                                 <node concept="liA8E" id="7OJcYq_5Al1" role="2OqNvi">
                                   <ref role="37wK5l" to="6peh:7OJcYq_2Qii" resolve="getJsonAnnotation" />
                                 </node>
+                              </node>
+                              <node concept="liA8E" id="LWt182287524" role="2OqNvi">
+                                <ref role="37wK5l" to="2qhi:~LanguageEntity.toMetaPointer()" resolve="toMetaPointer" />
                               </node>
                             </node>
                           </node>
@@ -820,16 +821,17 @@
                   </node>
                   <node concept="liA8E" id="RuBGkv9LsA" role="2OqNvi">
                     <ref role="37wK5l" to="7que:~SerializedClassifierInstance.getPropertyValue(io.lionweb.serialization.data.MetaPointer)" resolve="getPropertyValue" />
-                    <node concept="2YIFZM" id="7OJcYq_5H1M" role="37wK5m">
-                      <ref role="37wK5l" to="7que:~MetaPointer.from(io.lionweb.language.Feature)" resolve="from" />
-                      <ref role="1Pybhc" to="7que:~MetaPointer" resolve="MetaPointer" />
-                      <node concept="2OqwBi" id="7OJcYq_5Kcz" role="37wK5m">
+                    <node concept="2OqwBi" id="7OJcYq_5H1M" role="37wK5m">
+                      <node concept="2OqwBi" id="7OJcYq_5Kcz" role="2Oq$k0">
                         <node concept="37vLTw" id="7OJcYq_5IxR" role="2Oq$k0">
                           <ref role="3cqZAo" node="7OJcYq_5AkN" resolve="staple" />
                         </node>
                         <node concept="liA8E" id="7OJcYq_5Mhd" role="2OqNvi">
                           <ref role="37wK5l" to="6peh:7OJcYqxTQ2j" resolve="getJson" />
                         </node>
+                      </node>
+                      <node concept="liA8E" id="LWt165281132" role="2OqNvi">
+                        <ref role="37wK5l" to="2qhi:~Feature.toMetaPointer()" resolve="toMetaPointer" />
                       </node>
                     </node>
                   </node>
